@@ -8,8 +8,8 @@
   <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png?v=1">
   <link rel="icon" href="./icon.svg?v=1">
   <title>MAZO</title>
-  <script type="module" crossorigin src="./assets/index-cbS0Vz9o.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D3ZCQcCL.css">
+  <script type="module" crossorigin src="./assets/index-Bd0N8E4z.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-fSzBwyh1.css">
 </head>
 <body>
   <main aria-label="MAZO" aria-describedby="instructions">
@@ -19,12 +19,32 @@
       <div class="side right"><i aria-hidden="true"></i><span>Hold right to rotate right</span></div>
     </div>
   </main>
-  <button type="button" id="music" aria-label="Sound" aria-pressed="true">
-    <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M3 9h4l5-4v14l-5-4H3z"/>
-      <path class="playing" d="M16 9a5 5 0 0 1 0 6m3-9a9 9 0 0 1 0 12"/>
-      <path class="muted" d="m16 10 5 5m0-5-5 5"/>
+  <button id="settings" aria-label="Settings" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10 2h4l.6 2.5 2 .9 2.3-1.3 2.8 3-1.2 2.2.9 2 2.1.7v3l-2.5.7-.9 2 1.1 2.1-2.8 2.7-2.2-1.2-2 .8-.6 2.3h-4L9 22l-2-.9-2.2 1.2L2 19.5l1.2-2.2-.8-2L0 14.6v-3.5l2.4-.7.8-2L2 6.2l2.8-2.7 2.2 1.2 2-.8Z" transform="translate(2.4 1.3) scale(.8)"/>
+      <circle cx="12" cy="12" r="3.3"/>
     </svg>
   </button>
+  <dialog id="panel" aria-labelledby="heading">
+    <header><h2 id="heading">Settings</h2><button id="close" aria-label="Close" autofocus>×</button></header>
+    <div id="preferences">
+      <label><span id="music-label">Music</span><input id="music" type="checkbox" role="switch"></label>
+      <label><span id="effects-label">Sound effects</span><input id="effects" type="checkbox" role="switch"></label>
+      <fieldset><legend id="skin-label">Ball</legend>
+        <div id="skins"></div>
+      </fieldset>
+      <div class="pace"><span id="pace-label">Auto difficulty</span><b id="difficulty"></b></div>
+      <button id="replace">New maze</button>
+    </div>
+    <div id="confirmation" hidden>
+      <svg class="swap-mark" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M40 21a16 16 0 0 0-28-8L7 19m0-9v9h9M8 27a16 16 0 0 0 28 8l5-6m0 9v-9h-9"/>
+        <circle cx="24" cy="24" r="4" fill="#65f5bb" stroke="none"/>
+      </svg>
+      <h2 id="question">New maze?</h2>
+      <p id="consequence">This maze will be replaced by a new one at the same difficulty.</p>
+      <div class="actions"><button id="cancel">Cancel</button><button id="confirm">Replace</button></div>
+    </div>
+  </dialog>
 </body>
 </html>

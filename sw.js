@@ -1,4 +1,4 @@
-const version = "90810f714663ef7d4aec", files = ["assets/index-D3ZCQcCL.css","assets/index-cbS0Vz9o.js","assets/portal-b-80ApDiik.wav","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","logo.svg","manifest.webmanifest","stillwater.mp3"]
+const version = "0766ecc2f43f471893ac", files = ["assets/index-Bd0N8E4z.js","assets/index-fSzBwyh1.css","assets/portal-b-80ApDiik.wav","icon-180.png","icon-192.png","icon-512.png","icon.svg","index.html","logo.svg","manifest.webmanifest","stillwater.mp3"]
 // The build prepends version and files. Only intercept this game's own shell.
 const scope = self.registration.scope
 const prefix = 'maze-x-shell:' + scope + ':'
